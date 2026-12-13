@@ -73,10 +73,10 @@
   "plugins": [
     "-opencode.provider.openai-context-caps"
   ],
-  "model": "openai/gpt-6-astra-fast",
+  "model": "openai/gpt-6.3-astra",
   "agents": {
     "title": {
-      "model": "openai/gpt-6-astra-fast"
+      "model": "openai/gpt-6.3-astra"
     }
   },
   "default_agent": "build"
